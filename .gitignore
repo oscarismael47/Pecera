@@ -1,0 +1,6 @@
+respaldo/
+*.bin
+__pycache__/
+*.pyc
+build/
+.vscode/
